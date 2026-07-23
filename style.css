@@ -1,0 +1,21 @@
+.jumbotron {
+  padding-top: 6rem;
+  background-color: #d9edfa;
+}
+
+#projects {
+  background-color: #d9edfa;
+}
+
+section {
+  display: block;
+  padding-top: 5rem;
+}
+
+footer p {
+  margin: 0;
+}
+
+footer {
+  margin-top: -1px;
+}
